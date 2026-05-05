@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Akka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="soft-grain"></div>
+  <div class="floating-layer" aria-hidden="true">
+    <span style="--x: 8%; --d: 0s; --s: 1.1;">💗</span>
+    <span style="--x: 20%; --d: 3s; --s: .8;">✨</span>
+    <span style="--x: 33%; --d: 1.2s; --s: 1;">🦋</span>
+    <span style="--x: 48%; --d: 5s; --s: .7;">💕</span>
+    <span style="--x: 61%; --d: 2s; --s: 1.2;">✦</span>
+    <span style="--x: 74%; --d: 4.4s; --s: .9;">💖</span>
+    <span style="--x: 88%; --d: 1.8s; --s: 1;">🦋</span>
+  </div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music">
+    <span id="musicIcon">♪</span>
+  </button>
+
+  <main>
+    <section class="hero section" id="top">
+      <div class="hero-card reveal">
+        <p class="tiny-label">for my forever favorite person</p>
+        <h1 id="heroTitle">Happy Birthday Akka 💗</h1>
+        <p class="hero-subtitle">A small scrapbook of smiles, chaos, pretty memories, and all the love I carry for you.</p>
+        <div class="hero-actions">
+          <a href="#memories" class="primary-btn">Open Memories</a>
+          <a href="#letter" class="ghost-btn">Read Letter</a>
+        </div>
+      </div>
+      <div class="hero-stickers" aria-hidden="true">
+        <span class="sticker sticker-one">birthday girl</span>
+        <span class="sticker sticker-two">cutest akka</span>
+        <span class="tape tape-one"></span>
+        <span class="tape tape-two"></span>
+      </div>
+    </section>
+
+    <section class="memory-wrap section" id="memories">
+      <div class="section-heading reveal">
+        <p class="tiny-label">memory collage</p>
+        <h2>Little pieces of us</h2>
+      </div>
+
+      <div class="collage">
+        <article class="polaroid tilt-left reveal">
+          <img src="assets/media/memory-01.jpeg" alt="A beautiful birthday memory with Akka" />
+          <p>Birthday Girl</p>
+        </article>
+
+        <article class="polaroid video-card tilt-right reveal">
+          <video src="assets/media/akka.mp4" controls playsinline preload="metadata"></video>
+          <p>Our Moments</p>
+        </article>
+
+        <article class="paper-note reveal">
+          <span class="pin">♡</span>
+          <h3>Girls Party</h3>
+          <p>Every picture with you feels like a tiny celebration that stays warm in my heart.</p>
+        </article>
+
+        <article class="polaroid placeholder-photo tilt-soft reveal">
+          <div class="placeholder-inner">
+            <span>🦋</span>
+            <strong>Add Memory</strong>
+          </div>
+          <p>Besties Forever</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-paper reveal">
+        <span class="corner-sticker">💌</span>
+        <p class="tiny-label">a letter for you</p>
+        <h2>Dear Akka,</h2>
+        <p id="typedLetter" class="letter-text"></p>
+      </div>
+    </section>
+
+    <section class="extra-section section">
+      <div class="section-heading reveal">
+        <p class="tiny-label">tiny surprises</p>
+        <h2>Open when...</h2>
+      </div>
+      <div class="open-grid">
+        <button class="open-card reveal" data-note="When you miss me, remember I am always one call, one laugh, and one memory away.">
+          <span>🌙</span>
+          <strong>you miss me</strong>
+        </button>
+        <button class="open-card reveal" data-note="When you feel low, I hope you remember how loved, strong, and precious you are.">
+          <span>🌷</span>
+          <strong>you feel low</strong>
+        </button>
+        <button class="open-card reveal" data-note="When you smile, please know that it is one of my favorite things in the world.">
+          <span>✨</span>
+          <strong>you smile</strong>
+        </button>
+      </div>
+      <p class="open-note reveal" id="openNote">Tap a note, Akka.</p>
+
+      <div class="voice-note reveal">
+        <span>🎧</span>
+        <div>
+          <h3>Voice Note</h3>
+          <p>Add a file named <code>voice-note.mp3</code> in <code>assets/media</code> and this player will appear here.</p>
+          <audio id="voiceNote" src="assets/media/voice-note.mp3" controls></audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section section" id="final">
+      <div class="final-paper reveal">
+        <p>No matter where you are, you’re always with me 💕</p>
+        <button class="primary-btn" id="replayBtn" type="button">Replay Memories</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
